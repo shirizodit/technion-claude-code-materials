@@ -539,3 +539,7 @@ ul.bad-list li::before{background:var(--red)}
 .sec-tool .ico{font-size:58px;line-height:1}
 .sec-tool b{display:block;font-size:30px;margin-top:6px}
 @media (prefers-reduced-motion:reduce){.sec-dot,.sec-gate{animation:none}.sec-dot{opacity:1;right:50%}}
+
+.dd-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:22px;font-size:36px;font-weight:600}
+.dd-list li{display:flex;align-items:center;gap:20px}
+.dd-list .ico{font-size:52px;width:70px;text-align:center}
