@@ -379,38 +379,7 @@
   <aside class="notes"><p class="time">⏱ כ-3 דק׳</p><ul><li>חוקרת עם תיקיית מאמרים שמתמלאת כל שבוע. במקום לפתוח כל קובץ, מבקשים תקציר.</li><li>הכלי של Drive מוצא ומביא את הקבצים. מה שהוא מביא נכנס לשיחה, ואפשר להריץ עליו כל Skill.</li><li>paper-to-bullets הוא דוגמה מ-Session 4 לשילוב Skill ושרת.</li><li>זהירות: מאמר שמגיע מהרשת הוא תוכן לא אמין. prompt injection רלוונטי גם כאן.</li><li>למה זה חשוב לכם: סקירת ספרות אמיתית. כל מי שכותב תזה צריך את זה.</li><li>[לוודא ש-Drive זמין כ-Connector בחשבון, ושהשרת יודע לקרוא סוגי קבצים כמו PDF]</li></ul></aside>
 </section>
 
-<!-- 18 -->
-<section class="slide" data-mod="6">
-  <div class="kicker"><span class="badge demo">Live Demo</span></div>
-  <h2>שרת אקסל: הבקשה והיתרון</h2>
-  <div class="body">
-    <p>שומרים קובץ בשם <span class="en">sales.xlsx</span> בתיקייה ושואלים:</p>
-    <div class="code"><button class="copy">העתק</button>Use the excel server to open sales.xlsx: add a margin column = (revenue-cost)/revenue, build a bar chart of revenue by region, and save it.</div>
-    <div class="example mt"><div class="who">למה זה עדיף על צ׳אט</div>
-      <p>צ׳אט נותן טקסט. כאן Claude <strong>פותח את הקובץ שלכם</strong>, כותב נוסחאות חיות ומוסיף גרף. ואותו חיבור לכולם, בלי חשבון.</p></div>
-    <p class="mt hint">⚡ נסו עכשיו: שנו לנתונים שלכם, כמו ״חשב ממוצע ציונים לכל קורס והוסף גרף״.</p>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-4 דק׳</p><ul><li>הבקשה מה-PDF. לשנות ל-xlsx של מעבדה או ציונים אם רוצים דוגמה סטודנטית.</li><li>מה קורה: Claude מפעיל כלי של שרת האקסל, והקובץ משתנה באמת. פותחים ורואים עמודה, נוסחה וגרף.</li><li>ההבדל מצ׳אט: טקסט מול עבודה בתוך הקובץ.</li><li>לגבות את הקובץ לפני. Claude משנה קובץ אמיתי, והרשאות הן המנעול.</li><li>למה זה חשוב לכם: נתוני מעבדה וגרפים לדוח, בלי לחשב ידנית.</li></ul></aside>
-</section>
-
 <!-- 18b -->
-<section class="slide" data-mod="6">
-  <div class="kicker"><span class="mod">מודול 6</span> · Connectors</div>
-  <h2>השוואה: שלוש דרכים לעבוד עם אקסל</h2>
-  <div class="body">
-    <table class="cmp" style="font-size:24px">
-      <tr><th></th><th>שרת <span class="en">excel-mcp</span> בקלוד קוד</th><th><span class="en">Claude for Excel</span> (תוסף)</th><th>קונקטור <span class="en">Microsoft 365</span></th></tr>
-      <tr><td>איפה זה רץ</td><td>בטרמינל או ב-<span class="en">VS Code</span>, על קובץ מקומי</td><td>בתוך אפליקציית <span class="en">Excel</span>, בסרגל צד</td><td>בצ׳אט של <span class="en">claude.ai</span></td></tr>
-      <tr><td>מה זה עושה</td><td>קורא ועורך את קובץ ה-<span class="en">xlsx</span> עצמו</td><td>עובד על חוברת העבודה הפתוחה מולך</td><td>חיפוש וקריאה בלבד</td></tr>
-      <tr><td>עריכה</td><td>כן</td><td>כן</td><td>לא</td></tr>
-      <tr><td>קבצים</td><td>מקומיים בתיקייה</td><td>הקובץ הפתוח ב-<span class="en">Excel</span></td><td>ב-<span class="en">SharePoint</span> או <span class="en">OneDrive</span></td></tr>
-      <tr><td>מתאים ל</td><td>אוטומציה, שרשראות סקילים, עבודה על הרבה קבצים</td><td>ניתוח אינטראקטיבי, נוסחאות ועיצוב</td><td>חיפוש מידע במייל, <span class="en">Teams</span> וקבצים</td></tr>
-      <tr><td>התקנה</td><td><span class="en">uv</span> ופקודת <code>claude mcp add</code></td><td><span class="en">AppSource</span>, ואפשר הפצה דרך מנהל המערכת</td><td>הפעלה על ידי אדמין</td></tr>
-    </table>
-  </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>שלוש דרכים, ושלוש מטרות שונות.</li><li>שרת אקסל: רץ מקומית, עורך את הקובץ עצמו, מתאים לאוטומציה.</li><li>התוסף: יושב בתוך אקסל ועובד על מה שפתוח מולך.</li><li>הקונקטור של Microsoft 365: חיפוש וקריאה בלבד, בלי עריכה.</li></ul></aside>
-</section>
-
 <!-- 19 -->
 <section class="slide" data-mod="6">
   <div class="kicker"><span class="mod">מודול 6</span> · מחברים לסוכן</div>
