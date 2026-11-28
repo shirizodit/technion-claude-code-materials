@@ -565,3 +565,5 @@ ul.bad-list li::before{background:var(--red)}
 .code[data-tag]:has(+ .reveal.shown)::before{opacity:0}
 .code[data-tag]:not(.reveal)::before{background:#4ADE80}
 .code.reveal[data-tag]::before{white-space:pre;text-align:center;line-height:1.2;top:-44px}
+.sec-tool small{display:block;font-size:24px;font-weight:400;margin-top:6px;color:var(--ink-2,#3C4666)}
+.sec-tool small span{display:inline;font-size:inherit;margin:0}
