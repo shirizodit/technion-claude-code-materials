@@ -559,3 +559,6 @@ ul.bad-list li::before{background:var(--red)}
 @keyframes mk-2b{0%,49.3%{right:59%;opacity:0}52%{opacity:1}63.3%{right:81%;opacity:1}66%,100%{right:81%;opacity:0}}
 @keyframes mk-2c{0%,82.7%{right:59%;opacity:0}85.3%{opacity:1}96.7%{right:81%;opacity:1}99.3%,100%{right:81%;opacity:0}}
 @media (prefers-reduced-motion:reduce){.mk-b2.a,.mk-b2.b,.mk-b2.c{animation:none}}
+
+/* tilted yellow tag on a code block (pseudo-element, not copied) */
+.code[data-tag]::before{content:attr(data-tag);position:absolute;top:-18px;right:24px;transform:rotate(-4deg);background:#FFD43B;color:#1B2340;font:800 24px var(--sans);padding:6px 20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.25);direction:rtl;white-space:nowrap}
