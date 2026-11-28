@@ -513,3 +513,29 @@ ul.bad-list li::before{background:var(--red)}
 .tl.compact{gap:10px}.tl.compact .it{padding:10px 28px}
 .rules .card{display:flex;align-items:center;gap:18px;padding:18px 22px}.rules .icon{margin:0;flex:none}.rules h3{margin:0;font-size:30px}
 .safe-note p{font-size:26px}
+
+/* module 6 security slide: animated "hidden instruction stops at the approval gate" */
+.sec-flow{position:relative;display:flex;justify-content:space-between;align-items:center;margin:18px 40px 0}
+.sec-track{position:absolute;right:8%;left:8%;top:50%;height:0;border-top:6px dashed var(--line);z-index:0}
+.sec-node{position:relative;z-index:1;width:230px;background:var(--paper);border:2px solid var(--line);border-radius:24px;padding:20px 12px;text-align:center}
+.sec-node .ico{font-size:72px;line-height:1;margin-bottom:8px}
+.sec-node b{display:block;font-size:30px}
+.sec-node span{font-size:22px;color:var(--muted)}
+.sec-gate{border-color:var(--green);background:var(--green-soft);animation:sec-gate 7s infinite}
+.sec-act{opacity:.85}
+.sec-dot{position:absolute;z-index:2;top:50%;right:8.5%;width:50px;height:50px;margin:-25px -25px 0 0;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:32px;display:grid;place-items:center;animation:sec-go 7s infinite;opacity:0}
+@keyframes sec-go{
+  0%{right:8.5%;opacity:0;transform:scale(1)}
+  8%{right:8.5%;opacity:1}
+  30%{right:36.2%;opacity:1}
+  62%{right:50%;opacity:1;transform:scale(1)}
+  70%{right:50%;transform:scale(1.25)}
+  76%{right:52.5%;transform:scale(1)}
+  82%{right:50%;opacity:1}
+  92%,100%{right:50%;opacity:0}}
+@keyframes sec-gate{0%,60%{box-shadow:none}68%,84%{box-shadow:0 0 0 10px rgba(31,157,107,.28)}100%{box-shadow:none}}
+.sec-tools{display:flex;gap:28px;justify-content:center;margin-top:16px}
+.sec-tool{flex:1;max-width:420px;background:var(--acc-soft);border:2px solid var(--acc);border-radius:22px;padding:18px 12px;text-align:center}
+.sec-tool .ico{font-size:58px;line-height:1}
+.sec-tool b{display:block;font-size:30px;margin-top:6px}
+@media (prefers-reduced-motion:reduce){.sec-dot,.sec-gate{animation:none}.sec-dot{opacity:1;right:50%}}
