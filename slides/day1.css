@@ -548,11 +548,14 @@ ul.bad-list li::before{background:var(--red)}
 .mk-mcp{border-color:var(--acc);background:var(--acc-soft)}
 .mk-flow .sec-dot{width:auto;min-width:64px;height:56px;padding:0 16px;border-radius:30px;margin:-28px 0 0 0;background:var(--acc);font-size:28px;transform:translateX(50%)}
 .mk-b1{animation:mk-1 6s infinite}
-.mk-b2{animation:mk-2 6s infinite}
+.mk-b2.a{animation:mk-2a 18s infinite}.mk-b2.b{animation:mk-2b 18s infinite}.mk-b2.c{animation:mk-2c 18s infinite}
 @keyframes mk-1{0%{right:19%;opacity:0}8%{opacity:1}42%{right:41%;opacity:1}50%,100%{right:41%;opacity:0}}
-@keyframes mk-2{0%,48%{right:59%;opacity:0}56%{opacity:1}90%{right:81%;opacity:1}98%,100%{right:81%;opacity:0}}
 .sec-tool span{display:block;font-size:26px;margin-top:4px}
 .mk-yes{background:var(--green-soft);border-color:var(--green)}
 .mk-ask{background:#FFF4DC;border-color:#E0A526}
 .mk-no{background:var(--red-soft);border-color:var(--red)}
 @media (prefers-reduced-motion:reduce){.mk-b1,.mk-b2{animation:none}.mk-b1{right:30%;opacity:1}.mk-b2{opacity:0}}
+@keyframes mk-2a{0%,16%{right:59%;opacity:0}18.7%{opacity:1}30%{right:81%;opacity:1}32.7%,100%{right:81%;opacity:0}}
+@keyframes mk-2b{0%,49.3%{right:59%;opacity:0}52%{opacity:1}63.3%{right:81%;opacity:1}66%,100%{right:81%;opacity:0}}
+@keyframes mk-2c{0%,82.7%{right:59%;opacity:0}85.3%{opacity:1}96.7%{right:81%;opacity:1}99.3%,100%{right:81%;opacity:0}}
+@media (prefers-reduced-motion:reduce){.mk-b2.a,.mk-b2.b,.mk-b2.c{animation:none}}
