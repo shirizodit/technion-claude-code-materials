@@ -92,11 +92,37 @@
   <div class="kicker"><span class="mod">מודול 7</span> · מה זה סוכן · התמונה</div>
   <h2>צ׳אט ← סוכן ← סוכני-משנה</h2>
   <div class="body">
-    <div style="background:#fff;border-radius:22px;border:2px solid var(--line);padding:24px;display:flex;justify-content:center">
-      <img src="../assets/agents-picture.png" alt="Regular chat, agent with tools, and sub-agents" style="max-width:100%;max-height:560px;object-fit:contain" dir="ltr">
+    <div dir="rtl" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+      <div class="reveal" style="background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;min-height:430px">
+        <div style="font-size:26px;font-weight:800;color:#6C63FF;align-self:flex-start;letter-spacing:.5px">צ׳אט רגיל</div>
+        <div style="display:flex;align-items:center;gap:14px;margin-top:40px;direction:rtl">
+          <div style="font-size:78px;line-height:1">🧑</div>
+          <div style="font-size:44px;color:#6B7390;line-height:1">⇄</div>
+          <div style="background:#EEEDFF;border:3px solid #6C63FF;border-radius:18px;padding:10px 22px;font-weight:800;color:#6C63FF;text-align:center;font-size:34px">Claude</div>
+        </div>
+        <div style="font-size:25px;color:var(--ink-2,#4A5578);text-align:center;margin-top:auto;line-height:1.4">שואלים ← מקבלים תשובה<br>מילים בלבד · בלי כלים</div>
+      </div>
+      <div class="reveal" style="background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;min-height:430px">
+        <div style="font-size:26px;font-weight:800;color:#6C63FF;align-self:flex-start;letter-spacing:.5px">סוכן</div>
+        <div style="background:#EEEDFF;border:3px solid #6C63FF;border-radius:18px;padding:10px 22px;font-weight:800;color:#6C63FF;text-align:center;margin-top:22px;width:88%">
+          <div style="font-size:32px;color:#1B2340;margin-bottom:12px"><span class="en">Claude</span> + כלים</div>
+          <div style="display:flex;gap:8px;justify-content:center"><span style="background:#fff;border:2px solid #6C63FF;border-radius:10px;padding:3px 10px;font-size:21px;color:#6C63FF">קבצים</span><span style="background:#fff;border:2px solid #6C63FF;border-radius:10px;padding:3px 10px;font-size:21px;color:#6C63FF;background:#1B2340;color:#fff;border-color:#1B2340">הרצה</span><span style="background:#fff;border:2px solid #6C63FF;border-radius:10px;padding:3px 10px;font-size:21px;color:#6C63FF">אינטרנט</span></div>
+        </div>
+        <div style="font-size:25px;color:var(--ink-2,#4A5578);text-align:center;margin-top:auto;line-height:1.4">פועל בלולאה:<br>קורא ← מריץ ← בודק</div>
+      </div>
+      <div class="reveal" style="background:#fff;border:2px solid var(--line);border-radius:22px;padding:22px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;min-height:430px">
+        <div style="font-size:26px;font-weight:800;color:#6C63FF;align-self:flex-start;letter-spacing:.5px">סוכני-משנה</div>
+        <div style="background:#1B2340;color:#fff;border-radius:16px;padding:10px 28px;font-weight:800;font-size:30px;margin-top:6px">סוכן ראשי</div>
+        <div dir="ltr" style="display:flex;gap:90px;font-size:40px;color:#6C63FF;line-height:1;margin:-2px 0 -2px"><span>↙</span><span>↘</span></div>
+        <div style="display:flex;gap:14px;margin-top:0">
+          <div style="background:#EEEDFF;border:3px solid #6C63FF;border-radius:18px;padding:10px 22px;font-weight:800;color:#6C63FF;text-align:center;padding:8px 16px;font-size:26px;color:#1B2340">חוקר<div style="font-size:20px;font-weight:400;color:#6B7390">חלון שיחה משלו</div></div>
+          <div style="background:#EEEDFF;border:3px solid #6C63FF;border-radius:18px;padding:10px 22px;font-weight:800;color:#6C63FF;text-align:center;padding:8px 16px;font-size:26px;color:#1B2340">מבקר<div style="font-size:20px;font-weight:400;color:#6B7390">חלון שיחה משלו</div></div>
+        </div>
+        <div style="font-size:25px;color:var(--ink-2,#4A5578);text-align:center;margin-top:auto;line-height:1.4">מאציל תתי-משימות<br>למומחים</div>
+      </div>
     </div>
   </div>
-  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>אותה התקדמות, בתמונה אחת. צ׳אט: שואלים ומקבלים מילים.</li><li>סוכן: Claude עם כלים (קבצים, הרצה, אינטרנט) שעובד בלולאה: קורא, מריץ, בודק.</li><li>סוכני-משנה: סוכן ראשי שמאציל משימות למומחים, כל אחד עם חלון שיחה משלו.</li></ul></aside>
+  <aside class="notes"><p class="time">⏱ כ-2 דק׳</p><ul><li>אותה התקדמות, בתמונה אחת, וכל בלוק נחשף בקליק. צ׳אט: שואלים ומקבלים מילים.</li><li>סוכן: Claude עם כלים (קבצים, הרצה, אינטרנט) שעובד בלולאה: קורא, מריץ, בודק.</li><li>סוכני-משנה: סוכן ראשי שמאציל משימות למומחים, כל אחד עם חלון שיחה משלו.</li></ul></aside>
 </section>
 
 <!-- 4 -->
