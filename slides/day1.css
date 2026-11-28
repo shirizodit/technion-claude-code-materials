@@ -563,3 +563,4 @@ ul.bad-list li::before{background:var(--red)}
 /* tilted yellow tag on a code block (pseudo-element, not copied) */
 .code[data-tag]::before{content:attr(data-tag);position:absolute;top:-18px;right:24px;transform:rotate(-4deg);background:#FFD43B;color:#1B2340;font:800 24px var(--sans);padding:6px 20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.25);direction:rtl;white-space:nowrap}
 .code[data-tag]:has(+ .reveal.shown)::before{opacity:0}
+.code[data-tag]:not(.reveal)::before{background:#4ADE80}
